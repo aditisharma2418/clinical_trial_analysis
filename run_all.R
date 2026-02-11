@@ -1,0 +1,5 @@
+source("01_simulation.R")
+source("02_eda.R")
+source("03_assumptions.R")
+source("04_anova.R")
+source("05_regression.R")
